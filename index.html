@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خلاصة السنتيلا | الدفع عند الاستلام</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF8F5',
+            amberGold: '#C88A3B',
+            charcoal: '#1F2421',
+            ctaGreen: '#10B981',
+            ctaGreenHover: '#059669',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-cream text-charcoal antialiased selection:bg-amberGold/20">
+
+  <!-- شريط علوي -->
+  <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="font-extrabold text-lg tracking-tight text-charcoal">
+        Centella <span class="text-amberGold">DZ</span>
+      </div>
+      <a href="#order-form" class="bg-ctaGreen hover:bg-ctaGreenHover text-white text-sm font-bold px-4 py-2 rounded-lg transition">
+        اطلب الآن
+      </a>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي Hero -->
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-10 text-center">
+    <span class="inline-block bg-amberGold/15 text-amberGold font-bold text-xs px-3 py-1 rounded-full mb-3">
+      توصيل إلى 58 ولاية • الدفع عند الاستلام
+    </span>
+    <h1 class="text-2xl sm:text-4xl font-extrabold leading-snug text-charcoal mb-3">
+      خلاصة السنتيلا للعناية اليومية بالبشرة
+    </h1>
+    <p class="text-stone-600 text-sm sm:text-base max-w-xl mx-auto mb-6 leading-relaxed">
+      تركيبة لطيفة وسريعة الامتصاص مناسبة للاستعمال اليومي، تمنح بشرتك ترطيباً ومظهراً أكثر نعومة وتوازناً من أول أسبوع.
+    </p>
+
+    <div class="bg-white border border-stone-200 rounded-2xl p-5 shadow-sm max-w-md mx-auto mb-6">
+      <div class="text-xs text-stone-500 mb-1">السعر الخاص للعرض الحالي</div>
+      <div class="text-3xl font-extrabold text-charcoal mb-3">
+        3,400 <span class="text-base font-bold text-amberGold">د.ج</span>
+      </div>
+      <a href="#order-form" class="block w-full bg-ctaGreen hover:bg-ctaGreenHover text-white font-bold py-3.5 rounded-xl text-base transition">
+        اطلب الآن — الدفع عند الاستلام
+      </a>
+    </div>
+
+    <div class="grid grid-cols-3 gap-2 sm:gap-4 max-w-xl mx-auto text-xs sm:text-sm">
+      <div class="bg-white border border-stone-200 rounded-xl p-3">
+        <div class="font-bold text-charcoal">ترطيب عميق</div>
+        <div class="text-stone-500 text-xs mt-0.5">بدون ملمس دهني</div>
+      </div>
+      <div class="bg-white border border-stone-200 rounded-xl p-3">
+        <div class="font-bold text-charcoal">استعمال يومي</div>
+        <div class="text-stone-500 text-xs mt-0.5">مناسب لمعظم أنواع البشرة</div>
+      </div>
+      <div class="bg-white border border-stone-200 rounded-xl p-3">
+        <div class="font-bold text-charcoal">توصيل سريع</div>
+        <div class="text-stone-500 text-xs mt-0.5">للمنزل أو مكتب التوصيل</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- المزايا وطريقة الاستعمال -->
+  <section class="max-w-3xl mx-auto px-4 pb-10">
+    <div class="bg-white border border-stone-200 rounded-2xl p-6 space-y-5">
+      <h2 class="text-xl font-extrabold text-charcoal">لماذا يختارها زبائننا؟</h2>
+      <ul class="space-y-2.5 text-sm sm:text-base text-stone-700">
+        <li>• قوام خفيف يمتص بسرعة ولا يترك أثراً ثقيلاً على البشرة.</li>
+        <li>• يساعد على تهدئة مظهر البشرة بعد التعرض للشمس أو العوامل اليومية.</li>
+        <li>• مثالي كخطوة أساسية في الروتين الصباحي والمسائي.</li>
+      </ul>
+
+      <div class="border-t border-stone-100 pt-4">
+        <h3 class="font-bold text-base text-charcoal mb-2">طريقة الاستعمال:</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">
+          بعد تنظيف البشرة وتجفيفها بلطف، ضع قطرات مناسبة ووزعها بأطراف الأصابع حتى الامتصاص الكامل. يُنصح بإجراء اختبار تحسس بسيط على مساحة صغيرة قبل الاستخدام المنتظم.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- نموذج الطلب COD -->
+  <section id="order-form" class="max-w-3xl mx-auto px-4 pb-14">
+    <div class="bg-white border-2 border-amberGold/40 rounded-2xl p-6 shadow-sm">
+      <h2 class="text-xl font-extrabold text-charcoal mb-1">أكّد طلبك الآن</h2>
+      <p class="text-xs sm:text-sm text-stone-500 mb-5">
+        لا تحتاج إلى بطاقة دفع مسبقة — سنتصل بك لتأكيد الطلب قبل الإرسال.
+      </p>
+
+      <form id="codForm" class="space-y-4">
+        <div>
+          <label class="block text-sm font-bold mb-1">الاسم الكامل</label>
+          <input id="fullName" type="text" required placeholder="مثال: أمين بن علي"
+            class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amberGold" />
+        </div>
+
+        <div>
+          <label class="block text-sm font-bold mb-1">رقم الهاتف</label>
+          <input id="phone" type="tel" required pattern="0[567][0-9]{8}" placeholder="0550123456"
+            class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amberGold" />
+        </div>
+
+        <div>
+          <label class="block text-sm font-bold mb-1">الولاية</label>
+          <select id="wilaya" required
+            class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-amberGold">
+            <option value="">اختر الولاية</option>
+            <option>01 - أدرار</option>
+            <option>02 - الشلف</option>
+            <option>03 - الأغواط</option>
+            <option>04 - أم البواقي</option>
+            <option>05 - باتنة</option>
+            <option>06 - بجاية</option>
+            <option>07 - بسكرة</option>
+            <option>08 - بشار</option>
+            <option>09 - البليدة</option>
+            <option>10 - البويرة</option>
+            <option>11 - تمنراست</option>
+            <option>12 - تبسة</option>
+            <option>13 - تلمسان</option>
+            <option>14 - تيارت</option>
+            <option>15 - تيزي وزو</option>
+            <option>16 - الجزائر</option>
+            <option>17 - الجلفة</option>
+            <option>18 - جيجل</option>
+            <option>19 - سطيف</option>
+            <option>20 - سعيدة</option>
+            <option>21 - سكيكدة</option>
+            <option>22 - سيدي بلعباس</option>
+            <option>23 - عنابة</option>
+            <option>24 - قالمة</option>
+            <option>25 - قسنطينة</option>
+            <option>26 - المدية</option>
+            <option>27 - مستغانم</option>
+            <option>28 - المسيلة</option>
+            <option>29 - معسكر</option>
+            <option>30 - ورقلة</option>
+            <option>31 - وهران</option>
+            <option>32 - البيض</option>
+            <option>33 - إليزي</option>
+            <option>34 - برج بوعريريج</option>
+            <option>35 - بومرداس</option>
+            <option>36 - الطارف</option>
+            <option>37 - تندوف</option>
+            <option>38 - تيسمسيلت</option>
+            <option>39 - الوادي</option>
+            <option>40 - خنشلة</option>
+            <option>41 - سوق أهراس</option>
+            <option>42 - تيبازة</option>
+            <option>43 - ميلة</option>
+            <option>44 - عين الدفلى</option>
+            <option>45 - النعامة</option>
+            <option>46 - عين تموشنت</option>
+            <option>47 - غرداية</option>
+            <option>48 - غيليزان</option>
+            <option>49 - تيميمون</option>
+            <option>50 - برج باجي مختار</option>
+            <option>51 - أولاد جلال</option>
+            <option>52 - بني عباس</option>
+            <option>53 - إن صالح</option>
+            <option>54 - إن قزام</option>
+            <option>55 - تقرت</option>
+            <option>56 - جانت</option>
+            <option>57 - المغير</option>
+            <option>58 - المنيعة</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm font-bold mb-1">البلدية / العنوان</label>
+          <input id="address" type="text" required placeholder="البلدية أو أقرب نقطة مرجعية"
+            class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amberGold" />
+        </div>
+
+        <div>
+          <label class="block text-sm font-bold mb-1">الكمية</label>
+          <select id="quantity"
+            class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-amberGold">
+            <option value="1 وحدة — 3,400 د.ج">1 وحدة — 3,400 د.ج</option>
+            <option value="2 وحدات — 6,200 د.ج">2 وحدات — 6,200 د.ج</option>
+            <option value="3 وحدات — 8,700 د.ج">3 وحدات — 8,700 د.ج</option>
+          </select>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-ctaGreen hover:bg-ctaGreenHover text-white font-extrabold py-4 rounded-xl text-base transition cursor-pointer">
+          تأكيد الطلب الآن
+        </button>
+      </form>
+
+      <div id="confirmationBox" class="hidden mt-5 bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-xl p-4 text-sm space-y-2">
+        <div class="font-extrabold text-base">تم تسجيل طلبك مبدئياً بنجاح</div>
+        <p id="orderSummary"></p>
+        <a id="whatsappLink" href="#" target="_blank" rel="noopener"
+          class="inline-block mt-2 bg-ctaGreen text-white font-bold px-4 py-2 rounded-lg text-xs">
+          إرسال التفاصيل عبر واتساب للتأكيد الفوري
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-stone-200 py-6 text-center text-xs text-stone-500">
+    Centella DZ • عناية يومية بالبشرة • الدفع عند الاستلام
+  </footer>
+
+  <script>
+    // بدّل رقم الهاتف التالي برقمك بصيغة دولية بدون + أو أصفار بادئة (مثال للجزائر: 213550000000)
+    const WHATSAPP_NUMBER = "213550000000";
+
+    const form = document.getElementById("codForm");
+    const box = document.getElementById("confirmationBox");
+    const summary = document.getElementById("orderSummary");
+    const waLink = document.getElementById("whatsappLink");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("fullName").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const wilaya = document.getElementById("wilaya").value;
+      const address = document.getElementById("address").value.trim();
+      const quantity = document.getElementById("quantity").value;
+
+      const text = `طلب جديد - خلاصة السنتيلا%0Aالاسم: ${encodeURIComponent(name)}%0Aالهاتف: ${encodeURIComponent(phone)}%0Aالولاية: ${encodeURIComponent(wilaya)}%0Aالعنوان: ${encodeURIComponent(address)}%0Aالعرض: ${encodeURIComponent(quantity)}`;
+
+      summary.innerHTML = `الزبون: <strong>${name}</strong> | الهاتف: <strong>${phone}</strong><br/>الولاية: <strong>${wilaya}</strong> — ${address}<br/>العرض: <strong>${quantity}</strong>`;
+      waLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+      box.classList.remove("hidden");
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  </script>
+</body>
+</html>
